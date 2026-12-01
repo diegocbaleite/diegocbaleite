@@ -58,25 +58,17 @@
 
 ## 🚀 Projetos em destaque
 
-### 🐾 Sistema de Adoção de Animais
+### 1. [SEPLAG Estudos](https://github.com/diegocbaleite/Seplag-Estudos)
 
-API REST desenvolvida com **Java 21 e Spring Boot** para gerenciamento de usuários, animais, abrigos e processos de adoção.
+API REST de portfólio para gerenciar artistas, álbuns e capas, inspirada no desafio backend da SEPLAG. Desenvolvida com Java 21 e Spring Boot, com autenticação JWT, PostgreSQL e Flyway, armazenamento no MinIO, notificações via WebSocket com STOMP e testes unitários com JUnit e Mockito.
 
-**Tecnologias:**
+### 2. [AdotaLar](https://github.com/diegocbaleite/AdotaLar)
 
-`Java 21` • `Spring Boot` • `Spring Data JPA` • `PostgreSQL` • `MinIO` • `Swagger/OpenAPI`
+API REST para gerenciar animais, abrigos e solicitações de adoção. Demonstra regras de negócio na camada de serviço, validação de dados, persistência com Spring Data JPA e PostgreSQL e documentação com Swagger/OpenAPI.
 
-Principais conceitos aplicados:
+### 3. [Maratona Java](https://github.com/diegocbaleite/maratona-java)
 
-* Arquitetura em camadas
-* DTOs e Mappers
-* Bean Validation
-* Tratamento global de exceções
-* Relacionamentos JPA
-* Upload e armazenamento de imagens
-* Documentação de API com Swagger/OpenAPI
-
-🔗 [Ver projeto](https://github.com/diegocbaleite/Adocao_Java)
+Repositório de estudos com exercícios de fundamentos da linguagem, como tipos primitivos, operadores, estruturas de controle e arrays. Registra minha prática em Java e serve de apoio à preparação para certificação.
 
 ---
 
