@@ -20,7 +20,7 @@
 
 🚀 Também possuo experiência com desenvolvimento frontend utilizando **React**.
 
-📚 Atualmente aprofundando meus conhecimentos em **Java 21, Spring Boot, APIs REST, bancos de dados, Docker e arquitetura backend**.
+📚 Atualmente aprofundando meus conhecimentos em **Java, Spring Boot, APIs REST, bancos de dados, Docker e arquitetura backend**.
 
 ---
 
